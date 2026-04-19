@@ -68,3 +68,4 @@ node src/index.js
 - **Live code typewriter**: Watch AI agents write code file-by-file in real time — no black box, no guessing what the system is doing
 - **Confidence gauge**: Every phase must score ≥85% before advancing — the system knows when it's confident, not just when it's done
 - **Neural 3D background with agent orbs**: Three.js visualization where each AI agent appears as a glowing orb — color indicates role, size indicates token spend, pulsing means active"# Daedalus" 
+"# Daedalus" 
