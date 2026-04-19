@@ -1,0 +1,26 @@
+
+> ai-dev-team-dashboard@1.0.0 dev
+> vite --host 127.0.0.1 --strictPort --port 5173
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m351[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m6:49:07 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NeuralBackground.jsx[22m
+[2m6:49:07 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/NeuralBackground.jsx (resolved id: C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/components/NeuralBackground.jsx) in C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/App.jsx. Does the file exist?
+[2m6:49:37 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NeuralBackground.jsx[22m
+[2m6:49:41 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgentOrb.jsx[22m
+[2m6:49:41 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/AgentOrb.jsx (resolved id: C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/components/AgentOrb.jsx) in C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/components/AgentOrbGrid.jsx. Does the file exist?
+[2m6:49:57 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgentOrb.jsx[22m
+[2m6:49:59 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgentOrbGrid.jsx[22m
+[2m6:49:59 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/AgentOrbGrid.jsx (resolved id: C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/components/AgentOrbGrid.jsx) in C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/App.jsx. Does the file exist?
+[2m6:50:10 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgentOrbGrid.jsx[22m
+[2m6:50:13 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m6:55:15 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/LiveMetricsHUD.jsx[22m
+[2m6:55:15 pm[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to load url /src/components/LiveMetricsHUD.jsx (resolved id: C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/components/LiveMetricsHUD.jsx) in C:/Users/LENOVO/OneDrive/Desktop/AIDevFinal/dashboard/src/App.jsx. Does the file exist?
+[2m6:55:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/LiveMetricsHUD.jsx[22m
+[2m6:56:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m6:56:50 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m6:56:53 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m6:58:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m

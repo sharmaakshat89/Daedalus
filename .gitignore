@@ -1,0 +1,17 @@
+# Ignore all environment files
+.env
+.env.*
+!.env.example
+
+# Ignore node_modules in all folders
+node_modules/
+**/node_modules/
+
+# Optional: logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: OS files
+.DS_Store
+Thumbs.db

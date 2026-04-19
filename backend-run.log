@@ -1,0 +1,18 @@
+⚠️ Docker not available.
+
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║   🤖  AI DEV TEAM — Mission Control Server              ║
+║   Phase 7: Web Dashboard                                 ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+
+   ✅ Gemini initialized (model: gemini-2.5-flash)
+   ✅ REST API:    http://localhost:3000/api
+   ✅ WebSocket:   ws://localhost:3000/ws
+   ✅ Frontend:    http://localhost:5173
+
+   Waiting for dashboard connections...
+
+   GET /api/health
+   GET /api/health
